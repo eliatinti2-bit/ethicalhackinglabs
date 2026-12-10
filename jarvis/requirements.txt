@@ -1,0 +1,8 @@
+anthropic>=1.14
+faster-whisper
+sounddevice
+numpy
+pyttsx3
+psutil
+# Solo per la modalità --wake ("Hey Jarvis"):
+openwakeword
